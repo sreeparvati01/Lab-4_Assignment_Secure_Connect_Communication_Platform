@@ -152,11 +152,5 @@ The `screenshots/` folder contains evidence of:
 
 Authentication, Authorization, JWT, bcrypt, Protected Routes, CRUD Operations, RBAC, dotenv, MongoDB, Mongoose, EventEmitter, WebSockets, Socket.IO, and Real-Time Communication.
 
-## Author
 
-**Sree Parvati**
-
-B.Tech – Computer Science and Engineering (AI & ML)
-
-**Assignment:** Web Development – Assignment 4
 
